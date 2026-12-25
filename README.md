@@ -163,13 +163,7 @@ Potential areas for further development include:
 
 This project demonstrates the development of a full-stack enterprise-style application combining supplier data management, risk assessment, secure authentication, database integration, and interactive business intelligence dashboards.
 
-## Author
 
-**A. Aniruth**
-
-Full Stack Developer
-
-- GitHub: [@aniruth2311](https://github.com/aniruth2311)
 
 ---
 
